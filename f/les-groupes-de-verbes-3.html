@@ -12,6 +12,7 @@
 <a class='b' href='#' id='o'>Ouvrir la fiche</a>
 <p class='i'>Les groupes de verbes (3)</p>
 <p class='i'>Astuce : pour imprimer, utiliser le menu du visualiseur.</p>
+<p class='i' style='font-size:10px;color:#ddd'>v2</p>
 <script>
 var B = "JVBERi0xLjQKJcOkw7zDtsOfCjIgMCBvYmoKPDwvTGVuZ3RoIDMgMCBSL0ZpbHRlci9GbGF0ZURlY29kZT4+CnN0cmVhbQp4nI2WS28cIQyA7/wKzpVCgQFmRhohZTcPKbdtR+ohyil9XLqVupf8/ZqnDWyb7hwWY/vjZRukUPyN/eaS30ih+WKUWLhdLbQv39iXD/xXVIbv8oMddqYXYbmNZvtX/vFBcT3x/fvzJpVXm9Ry8nqTBj4rHYgWWk7O3mzQXOTqpy33RcNbaKz+BjwP8hg6HGhj4w6sD/I+QB+g9y7ZHxM9kR1oJu+2TAhdCaqkf9mf2P3OTjB9FacPE8Wpv56Z5m95YZ8eGSzfwU6cuZlmUEfhJ/8M7ice1m+smGBzNDeLFq5uTfUH
 tOFWTYHB9CrhP0kBQuUzszZucdVS+cwW+HfUN4CN03AeBZwkBBdtAqGWygVMfCNYhtVUcJQIOGszqGqpXMHoG8CToVuRJAQXbQKhlsoFTHwDWC8THGIBJwnBRZtAqKVyARPfCNYGsdAm0KjJiKxBqeKKT4ApZwTikoTAok0Q1FK5YIlvBEsjVgRHiYCzNoOqlsoVjL4xEkKA10AIAomDpMvHXnRErEFQ/ZqoxdwYAw8Nx9hBw/H40bA/QTQbj6OYjfuJZsOWoN2Yc9dTvUurLl/b3OiTrg3wPnOaKO2Cvw26Noa7uOkCsjn8Pmza8tLXra5GdMWnTfS+grTZ2peBJu26TG4zqE3KLgm67GpiGZdKq+NYhGmJGysprVNjOaTFZqxpWDvGskQLQF9l
@@ -122,5 +123,7 @@ function ouvrir() {
   f.setAttribute('style','position:fixed;top:0;left:0;width:100%;height:100%;border:0;z-index:9;background:#fff');
   document.body.appendChild(f);
 }
-document.getElementById('o').onclick = function(e) { e.preventDefault(); ouvrir(); };
+document.getElementById('o').onclick = function(e) { e.preventDefault();
+  try { ouvrir(); } catch(err) { alert("Erreur d'ouverture : " + err); }
+};
 </script></body></html>
