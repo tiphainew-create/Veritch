@@ -1,0 +1,58 @@
+{
+ "cycle2": [
+  {
+   "titre": "Numération 1",
+   "slug": "numération-1.html",
+   "materiel": "etoilium"
+  }
+ ],
+ "cycle3": [
+  {
+   "titre": "Les groupes de verbes (3)",
+   "slug": "les-groupes-de-verbes-3.html",
+   "materiel": "etoilium"
+  },
+  {
+   "titre": "Le COD (atelier 3)",
+   "slug": "le-cod-atelier-3.html",
+   "materiel": "etoilium"
+  },
+  {
+   "titre": "Le sens de la division",
+   "slug": "le-sens-de-la-division.html",
+   "materiel": "lexidata"
+  },
+  {
+   "titre": "Les natures de mots (complet)",
+   "slug": "natures-de-mots.html",
+   "materiel": "lexidata"
+  },
+  {
+   "titre": "La division posée (2)",
+   "slug": "la-division-posée-2.html",
+   "materiel": "topscore"
+  },
+  {
+   "titre": "Géométrie : les polygones",
+   "slug": "géométrie--les-polygones.html",
+   "materiel": "veritech"
+  },
+  {
+   "titre": "Présent : verbes irréguliers (1)",
+   "slug": "présent--verbes-irréguliers-1.html",
+   "materiel": "veritech"
+  }
+ ],
+ "cycle4": [
+  {
+   "titre": "Français CM2 - série 4",
+   "slug": "français-cm2---série-4.html",
+   "materiel": "lexidata"
+  },
+  {
+   "titre": "Conjugaison : tous les temps",
+   "slug": "conjugaison--tous-les-temps.html",
+   "materiel": "veritech"
+  }
+ ]
+}
